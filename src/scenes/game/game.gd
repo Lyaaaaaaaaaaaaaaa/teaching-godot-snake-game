@@ -8,7 +8,7 @@ func _on_game_over_timeout() -> void:
 func _quand_fruit_mange() -> void:
     Global.score_actuel = Global.score_actuel + 5
     if Global.score_actuel % 25 == 0:
-        %Grid.increase_pace()
+        %Grid.accelerer_vitesse_jeu()
     %Points.compteur_points = Global.score_actuel
 
 

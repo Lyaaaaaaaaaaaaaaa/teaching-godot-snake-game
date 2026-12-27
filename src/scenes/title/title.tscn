@@ -28,7 +28,6 @@ texture = ExtResource("2_hlmx7")
 [node name="HighScore" parent="Contents" unique_id=967387043 instance=ExtResource("3_ncjm3")]
 unique_name_in_owner = true
 layout_mode = 2
-compteur_points = null
 label = "High Score"
 
 [node name="Buttons" type="HBoxContainer" parent="Contents" unique_id=228571971]

@@ -62,7 +62,7 @@ func _ready() -> void:
 
 
 ## Increases game difficulty, making the snake move faster.
-func increase_pace() -> void:
+func accelerer_vitesse_jeu() -> void:
     if $Timer.wait_time > 0.08:
         $Timer.wait_time -= 0.02
 
