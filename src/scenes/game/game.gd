@@ -6,7 +6,7 @@ func _on_game_over_timeout() -> void:
 
 
 func _on_grid_food_eaten() -> void:
-    Global.score_actuel += 5
+    Global.score_actuel = Global.score_actuel + 5
     if Global.score_actuel % 25 == 0:
         %Grid.increase_pace()
     %Points.count = Global.score_actuel

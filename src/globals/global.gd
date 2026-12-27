@@ -7,9 +7,7 @@ const CHEMIN_SCORE_RECORD : String = "user://high_score.json"
 
 ## Current game session score.
 var score_actuel: int = 0:
-    set(value):
-        score_actuel = value
-        score_record = maxi(score_actuel, score_record)
+    set = definir_le_score
 
 ## This game's highest recorded score.
 @onready
@@ -30,3 +28,8 @@ func load_high_score() -> int:
 func save_high_score() -> void:
     if score_record == score_actuel:
         Data.save_json(CHEMIN_SCORE_RECORD, {score_record = score_record})
+
+
+func definir_le_score(p_nouveau_score : int) -> void:
+    score_actuel = p_nouveau_score
+    score_record = maxi(score_actuel, score_record)
