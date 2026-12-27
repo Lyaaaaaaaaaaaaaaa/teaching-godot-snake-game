@@ -13,7 +13,7 @@ func _quand_fruit_mange() -> void:
 
 
 func _on_grid_game_over() -> void:
-    Global.save_high_score()
+    Global.sauvegarder_score_record()
     %Pause.disabled = true
     %Points.blink_count()
     $GameOver.start()

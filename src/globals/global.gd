@@ -25,7 +25,7 @@ func load_high_score() -> int:
 
 
 ## Stores the high score value in the game data file.
-func save_high_score() -> void:
+func sauvegarder_score_record() -> void:
     if score_record == score_actuel:
         Data.save_json(CHEMIN_SCORE_RECORD, {score_record = score_record})
 
