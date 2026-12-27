@@ -1,45 +1,45 @@
-# snake.gd • [![made with Godot 4.7][badge]][godot]
+# snake.gd
 
 ## Choix du français
 
-Pour des raisons de facilités, le code a été traduit en français car le contexte le permet.
+Pour des raisons de facilités, le code a été partiellement traduit en français car le contexte le permet.
 Rajouter une couche de complexité avec de l'anglais lors de la découverte n'apporte rien.
 
 ## Exercices à faire
 
-### Modifier le meilleurs score par défaut
+### I - Modifier le meilleurs score par défaut
 
-**Au démarrage du jeu, le score par défaut est de 20 points. Cette valeur est stockée
-dans une constante et initialisée à 20.**
+Au démarrage du jeu, le score par défaut est de 20 points. Cette valeur est stockée
+dans une constante et initialisée à 20.
 
 *La solution se trouve dans le fichier `src/globals/global.gd`*
 
 *Il faut changer une valeur dans le fichier*
 
-Terminé lorsque le score affiché au lancement du jeu n'est plus 20.
+**Terminé lorsque le score affiché au lancement du jeu n'est plus 20.**
 
 
-### Inverser les directions du serpent
+### II - Inverser les directions du serpent
 
 *La solution se trouve dans le fichier `src/scenes/game/game.gd`*
 
 *Il faut remplacer l'appel de fonction par une autre*
 
-Terminé lorsque:
+**Terminé lorsque:
 - j'appuie sur la gauche, le serpent tourne à droite;
-- j'appuie sur la droite, le serpent tourne à gauche.
+- j'appuie sur la droite, le serpent tourne à gauche.**
 
-### Changer les points obtenus en mangeant un fruit
+### III - Changer les points obtenus en mangeant un fruit
 
 Actuellement, si je mange un fruit, je gagne 5 points.
 Je veux pouvoir en gagner 25 à chaque fois.
 
 *La solution se trouve dans le fichier `src/scenes/game/game.gd`*
 
-Terminé lorsque:
-- Je gagne 25 points à chaque fruit mangé.
+**Terminé lorsque:
+- Je gagne 25 points à chaque fruit mangé.**
 
-### Réduire la difficulté du jeu
+### IV - Réduire la difficulté du jeu
 
 À chaque fois que mon nouveau score atteint un multiplicateur de 25, le jeu accélère.
 Maintenant que chaque fruit rapporte 25 points, le jeu accélère à chaque fois.
@@ -48,8 +48,8 @@ Maintenant que chaque fruit rapporte 25 points, le jeu accélère à chaque fois
 
 Il va falloir changer la formule de la condition dans la fonction `_quand_fruit_mange`
 
-Terminé lorsque: 
-- le jeu accélère à chaque multiplicateur de 100.
+**Terminé lorsque: 
+- le jeu accélère à chaque multiplicateur de 100.**
 
 ## Source
 
