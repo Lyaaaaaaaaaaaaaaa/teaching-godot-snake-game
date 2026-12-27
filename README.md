@@ -1,59 +1,59 @@
-# snake.gd • [![made with Godot 4.6][badge]][godot]
+# snake.gd • [![made with Godot 4.7][badge]][godot]
 
-A port of this silly game, dating back the _1970s_.
+## Choix du français
 
-> [!IMPORTANT]
-> For a version of this same project made with Godot Engine 3.5, switch to the
-> `godot-3.x` branch. However, that version of the project is deprecated and
-> will not get more updates.
+Pour des raisons de facilités, le code a été traduit en français car le contexte le permet.
+Rajouter une couche de complexité avec de l'anglais lors de la découverte n'apporte rien.
 
-> [!TIP]
-> Se preferir, uma tradução deste mesmo texto está disponível em [português
-> brasileiro](README.pt_BR.md).
+## Exercices à faire
 
+### Modifier le meilleurs score par défaut
 
-## Motivation
+**Au démarrage du jeu, le score par défaut est de 20 points. Cette valeur est stockée
+dans une constante et initialisée à 20.**
 
-> Hi! This was my first stab at a full game project made with Godot, so bear
-> with me. After reading many tutorials to get the hang of it, I needed
-> something quick and easy to practice the stuff I've just learned. Because
-> I'm a "very" creative person, [I ended making the same thing again][phaser].
-> [...]
+*La solution se trouve dans le fichier `src/globals/global.gd`*
 
-Here we are again, several years later, repeating the same mistake 😂
+*Il faut changer une valeur dans le fichier*
 
-However, the original project had its share of issues, so I decided to take off
-the dust and see what could be salvaged from it. It has been rewritten from
-scratch for the most part, but the basic stuff is still there. Most of the code
-is annotated, so anyone just starting their _gamedev_ journey with Godot Engine
-can follow along and learn a thing or two.
-
-> [!TIP]
-> The original project, written back in 2018, is available in the `master`
-> branch of this repository.
+Terminé lorsque le score affiché au lancement du jeu n'est plus 20.
 
 
-## Playing the game
+### Inverser les directions du serpent
 
-> **For those who need an introduction**: guide the snake, collecting the tiny
-> pieces of food that appear scattered around the board. Every time the snake
-> feeds, it grows a little. The game pace speeds up gradually. If it hits
-> against its own body – or it accomplishes the impossible mission of conquering
-> the whole board – it's game over.
+*La solution se trouve dans le fichier `src/scenes/game/game.gd`*
 
-To play the game, just open the project in Godot Engine and hit <kbd>F5</kbd>.
-The application resembles a mobile interface, though its also fully controllable
-with the keyboard:
+*Il faut remplacer l'appel de fonction par une autre*
 
-  - In the title screen: press <kbd>Enter</kbd> to start a new game,
-    or <kbd>ESC</kbd> to end the application.
+Terminé lorsque:
+- j'appuie sur la gauche, le serpent tourne à droite;
+- j'appuie sur la droite, le serpent tourne à gauche.
 
-  - Inside the game: Move the snake using the left (<kbd>←</kbd>) and right
-    (<kbd>→</kbd>) arrow keys. Hit <kbd>Enter</kbd> to pause or resume the game
-    at any time.
+### Changer les points obtenus en mangeant un fruit
 
-The game saves your best score at the end of the session.
+Actuellement, si je mange un fruit, je gagne 5 points.
+Je veux pouvoir en gagner 25 à chaque fois.
 
+*La solution se trouve dans le fichier `src/scenes/game/game.gd`*
+
+Terminé lorsque:
+- Je gagne 25 points à chaque fruit mangé.
+
+### Réduire la difficulté du jeu
+
+À chaque fois que mon nouveau score atteint un multiplicateur de 25, le jeu accélère.
+Maintenant que chaque fruit rapporte 25 points, le jeu accélère à chaque fois.
+
+*La solution se trouve dans `src/scenes/game/game.gd`*
+
+Il va falloir changer la formule de la condition dans la fonction `_quand_fruit_mange`
+
+Terminé lorsque: 
+- le jeu accélère à chaque multiplicateur de 100.
+
+## Source
+
+https://github.com/MCMLXXXV/godot-snake-game
 
 ## License
 
