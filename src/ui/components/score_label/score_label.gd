@@ -3,9 +3,9 @@
 extends HBoxContainer
 
 @export_range(0, 9999, 1)
-var count: int = 0:
+var compteur_points: int = 0:
     set(value):
-        count = value
+        compteur_points = value
         $Count.text = str(value)
 
 

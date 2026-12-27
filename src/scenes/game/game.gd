@@ -5,11 +5,11 @@ func _on_game_over_timeout() -> void:
     get_tree().change_scene_to_file("uid://bywxe1ldtf0mh")
 
 
-func _on_grid_food_eaten() -> void:
+func _quand_fruit_mange() -> void:
     Global.score_actuel = Global.score_actuel + 5
     if Global.score_actuel % 25 == 0:
         %Grid.increase_pace()
-    %Points.count = Global.score_actuel
+    %Points.compteur_points = Global.score_actuel
 
 
 func _on_grid_game_over() -> void:
@@ -20,7 +20,7 @@ func _on_grid_game_over() -> void:
 
 
 func _on_pause_toggled(value: bool) -> void:
-    %Grid.is_paused = value
+    %Grid.jeu_en_pause = value
     %Grid.visible = not value
     %PauseOverlay.visible = value
 
@@ -32,19 +32,13 @@ func _on_start_timeout() -> void:
     %Grid.start()
 
 
-func _on_turn_left_pressed() -> void:
-    %Grid.snake_turn_left()
+func _quand_appuye_tourner_a_gauche() -> void:
+    %Grid.tourner_a_gauche_serpent()
 
 
-func _on_turn_right_pressed() -> void:
-    %Grid.snake_turn_right()
+func _quand_appuye_tourner_a_droite() -> void:
+    %Grid.tourner_a_droite_serpent()
 
 
 func _ready() -> void:
     Global.score_actuel = 0
-
-# Still looking for any player input handling logic, heh?
-# That is fully accomplished by the buttons shortcuts and their `pressed`
-# signal callbacks. This way you could, for example, export the project to a
-# mobile device and don't require a computer keyboard to play the game.
-# Just don't rely on it too much...

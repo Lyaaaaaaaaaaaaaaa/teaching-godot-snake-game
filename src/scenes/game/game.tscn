@@ -33,6 +33,7 @@ layout_mode = 2
 [node name="Points" parent="Contents" unique_id=195380853 instance=ExtResource("1_woiv1")]
 unique_name_in_owner = true
 layout_mode = 2
+compteur = null
 
 [node name="Frame" type="PanelContainer" parent="Contents" unique_id=2103484006]
 layout_mode = 2
@@ -106,8 +107,9 @@ shortcut_in_tooltip = false
 
 [connection signal="timeout" from="Start" to="." method="_on_start_timeout"]
 [connection signal="timeout" from="GameOver" to="." method="_on_game_over_timeout"]
-[connection signal="food_eaten" from="Contents/Frame/WorldContainer/World/Grid" to="." method="_on_grid_food_eaten"]
+[connection signal="food_eaten" from="Contents/Frame/WorldContainer/World/Grid" to="." method="_quand_fruit_mange"]
 [connection signal="game_over" from="Contents/Frame/WorldContainer/World/Grid" to="." method="_on_grid_game_over"]
 [connection signal="toggled" from="Contents/Buttons/Pause" to="." method="_on_pause_toggled"]
 [connection signal="pressed" from="Contents/Buttons/TurnLeft" to="." method="_on_turn_left_pressed"]
-[connection signal="pressed" from="Contents/Buttons/TurnRight" to="." method="_on_turn_right_pressed"]
+[connection signal="pressed" from="Contents/Buttons/TurnLeft" to="." method="_quand_appuye_tourner_a_gauche"]
+[connection signal="pressed" from="Contents/Buttons/TurnRight" to="." method="_quand_appuye_tourner_a_droite"]

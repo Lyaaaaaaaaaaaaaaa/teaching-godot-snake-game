@@ -10,4 +10,4 @@ func _on_quit_pressed() -> void:
 
 
 func _ready() -> void:
-    %HighScore.count = Global.score_record
+    %HighScore.compteur_points = Global.score_record
