@@ -4,17 +4,17 @@ extends HBoxContainer
 
 @export_range(0, 9999, 1)
 var count: int = 0:
-	set(value):
-		count = value
-		$Count.text = str(value)
+    set(value):
+        count = value
+        $Count.text = str(value)
 
 
 @export
 var label: String = "Points":
-	set(value):
-		label = value
-		$Heading.text = label
+    set(value):
+        label = value
+        $Heading.text = label
 
 
 func blink_count() -> void:
-	$Animations.play("blink")
+    $Animations.play("blink")

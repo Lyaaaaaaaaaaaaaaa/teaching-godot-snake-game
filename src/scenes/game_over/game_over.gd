@@ -6,4 +6,4 @@ func _on_timer_timeout() -> void:
 
 
 func _ready() -> void:
-	%Points.count = Global.score
+	%Points.count = Global.score_actuel

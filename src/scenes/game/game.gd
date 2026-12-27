@@ -2,46 +2,46 @@ extends MarginContainer
 
 
 func _on_game_over_timeout() -> void:
-	get_tree().change_scene_to_file("uid://bywxe1ldtf0mh")
+    get_tree().change_scene_to_file("uid://bywxe1ldtf0mh")
 
 
 func _on_grid_food_eaten() -> void:
-	Global.score += 5
-	if Global.score % 25 == 0:
-		%Grid.increase_pace()
-	%Points.count = Global.score
+    Global.score_actuel += 5
+    if Global.score_actuel % 25 == 0:
+        %Grid.increase_pace()
+    %Points.count = Global.score_actuel
 
 
 func _on_grid_game_over() -> void:
-	Global.save_high_score()
-	%Pause.disabled = true
-	%Points.blink_count()
-	$GameOver.start()
+    Global.save_high_score()
+    %Pause.disabled = true
+    %Points.blink_count()
+    $GameOver.start()
 
 
 func _on_pause_toggled(value: bool) -> void:
-	%Grid.is_paused = value
-	%Grid.visible = not value
-	%PauseOverlay.visible = value
+    %Grid.is_paused = value
+    %Grid.visible = not value
+    %PauseOverlay.visible = value
 
 
 func _on_start_timeout() -> void:
-	%Pause.disabled = false
-	%StartOverlay.visible = false
-	%Grid.visible = true
-	%Grid.start()
+    %Pause.disabled = false
+    %StartOverlay.visible = false
+    %Grid.visible = true
+    %Grid.start()
 
 
 func _on_turn_left_pressed() -> void:
-	%Grid.snake_turn_left()
+    %Grid.snake_turn_left()
 
 
 func _on_turn_right_pressed() -> void:
-	%Grid.snake_turn_right()
+    %Grid.snake_turn_right()
 
 
 func _ready() -> void:
-	Global.score = 0
+    Global.score_actuel = 0
 
 # Still looking for any player input handling logic, heh?
 # That is fully accomplished by the buttons shortcuts and their `pressed`
